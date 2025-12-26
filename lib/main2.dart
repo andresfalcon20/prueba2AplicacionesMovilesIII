@@ -20,7 +20,7 @@ class _Pantalla2ScreenState extends State<Pantalla2Screen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text("Aplicación Bancaria")),
-      body: paginas[indice], // Muestra la página seleccionada
+      body: paginas[indice],
       bottomNavigationBar: BottomNavigationBar(
         currentIndex: indice,
         onTap: (value) => setState(() {
@@ -28,11 +28,11 @@ class _Pantalla2ScreenState extends State<Pantalla2Screen> {
         }),
         items: const [
           BottomNavigationBarItem(
-            icon: Icon(Icons.swap_horiz), // Icono para Transferencias
+            icon: Icon(Icons.swap_horiz),
             label: "Transferencias",
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.account_balance_wallet), // Icono para Depósitos
+            icon: Icon(Icons.account_balance_wallet),
             label: "Depósitos",
           ),
         ],
